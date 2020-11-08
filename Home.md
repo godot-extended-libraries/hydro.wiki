@@ -63,7 +63,30 @@ If you have a complex object that is not floating properly, you can add an Immed
 *  If you want an object to start in the water, place it as close to its "rest" height on the water as possible.  Starting a little too high is usually better than starting too low.
 *  Make sure that your water height function returns the desired height in global coordinates, and that your wave height does not exceed the bounds of its enclosing [WaterArea](class_WaterArea).
 
+## Testing
 
+The `stresstest.gd` script can be used to generate and run a test in which one or more cubes will drop through a [WaterArea](class_WaterArea).
+
+You can configure the test using the following arguments:
+```
+    --cubes=n
+        The number of cubes to generate
+    --density=n
+        Sets the density of the cubes.  Must be larger than 1.0 in order to sink.
+    --depth=n
+        Exit when all cubes sink to this depth
+    --faces=n
+        The number of faces to generate per-cube.  For exact results, use 6 times a square number.
+        For example, 3 * 3 * 6 = 54 faces.
+    --size=n
+        The size of each cube
+```
+
+After the test is complete, some statistics will be printed to the console.  These tests may be useful for performance profiling, benchmarking, or regression testing.
+
+Example Command:
+
+`bin/godot.x11.opt.tools.64.llvm -s modules/hydro/tests/stresstest.gd --cubes=1000 --faces=54 --size=1 --depth=5 --density 1.5`
 
 ## Technical References
 
