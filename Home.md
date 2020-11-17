@@ -63,6 +63,9 @@ If you have a complex object that is not floating properly, you can add an Immed
 *  If you want an object to start in the water, place it as close to its "rest" height on the water as possible.  Starting a little too high is usually better than starting too low.
 *  Make sure that your water height function returns the desired height in global coordinates, and that your wave height does not exceed the bounds of its enclosing [WaterArea](class_WaterArea).
 
+### Known issues
+Up to and including Godot 3.2.3, there is an [engine bug](https://github.com/godotengine/godot/issues/37048) in which getting the area of a face returns twice the area it should.  This impacts both the buoyancy and the drag/lift forces that are generated.  This module works around the bug, but if the problem is fixed on the engine side the results will become incorrect.  Should you need to disable the workaround, you can switch the macro [here](https://github.com/godot-extended-libraries/hydro/blob/master/src/hydro_rigid_body.cpp#L45).
+
 ## Testing
 
 The `stresstest.gd` script can be used to generate and run a test in which one or more cubes will drop through a [WaterArea](class_WaterArea).
