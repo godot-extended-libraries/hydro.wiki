@@ -25,11 +25,15 @@ Finally, the WaterArea acts as a standard Area node.  It can be used to trigger 
 Properties
 ----------
 
-+-------+------------------------------------------------------------+
-| float | `density <class_WaterArea_property_density>`_           |
-+-------+------------------------------------------------------------+
-| float | `water_height <class_WaterArea_property_water_height>`_ |
-+-------+------------------------------------------------------------+
++---------+----------------------------------------------------------------+
+| float   | `density <class_WaterArea_property_density>`_               |
++---------+----------------------------------------------------------------+
+| Vector3 | `flow_direction <class_WaterArea_property_flow_direction>`_ |
++---------+----------------------------------------------------------------+
+| float   | `viscosity <class_WaterArea_property_viscosity>`_           |
++---------+----------------------------------------------------------------+
+| float   | `water_height <class_WaterArea_property_water_height>`_     |
++---------+----------------------------------------------------------------+
 
 Property Descriptions
 ---------------------
@@ -45,6 +49,34 @@ Property Descriptions
 +----------+--------------------+
 
 Sets the density of the water in this area.  Freshwater is 1000 kg/m^3, and seawater ranges from 1020 - 1029 kg/m^3.
+
+----
+
+.. _class_WaterArea_property_flow_direction:
+
+- Vector3 **flow_direction**
+
++----------+---------------------------+
+| *Setter* | set_flow_direction(value) |
++----------+---------------------------+
+| *Getter* | get_flow_direction()      |
++----------+---------------------------+
+
+Creates a uniform current running through the area in the specified direction.  Any object submerged in this area will be pushed in the direction of the current.
+
+----
+
+.. _class_WaterArea_property_viscosity:
+
+- float **viscosity**
+
++----------+----------------------+
+| *Setter* | set_viscosity(value) |
++----------+----------------------+
+| *Getter* | get_viscosity()      |
++----------+----------------------+
+
+Adjusts the viscosity of the water in this area.  This value changes the resistance to motion through the fluid without affecting buoyancy.  The default value of 1.0 is a good starting point for water; for thicker substances such as maple syrup or lava try increasing the value.
 
 ----
 
