@@ -27,11 +27,11 @@ By default, the mass of a `HydroRigidBody <class_HydroRigidBody>`_ is centered a
 Properties
 ----------
 
-+---------+--------------------------------------------------------+
-| float   | `mass <class_WatercraftBallast_property_mass>`_     |
-+---------+--------------------------------------------------------+
-| Vector3 | `origin <class_WatercraftBallast_property_origin>`_ |
-+---------+--------------------------------------------------------+
++---------+--------------------------------------------------------+----------------------+
+| float   | `mass <class_WatercraftBallast_property_mass>`_     | ``0.0``              |
++---------+--------------------------------------------------------+----------------------+
+| Vector3 | `origin <class_WatercraftBallast_property_origin>`_ | ``Vector3(0, 0, 0)`` |
++---------+--------------------------------------------------------+----------------------+
 
 Property Descriptions
 ---------------------
@@ -40,11 +40,13 @@ Property Descriptions
 
 - float **mass**
 
-+----------+-----------------+
-| *Setter* | set_mass(value) |
-+----------+-----------------+
-| *Getter* | get_mass()      |
-+----------+-----------------+
++-----------+-----------------+
+| *Default* | ``0.0``         |
++-----------+-----------------+
+| *Setter*  | set_mass(value) |
++-----------+-----------------+
+| *Getter*  | get_mass()      |
++-----------+-----------------+
 
 The mass of the ballast.
 
@@ -54,11 +56,13 @@ The mass of the ballast.
 
 - Vector3 **origin**
 
-+----------+-------------------+
-| *Setter* | set_origin(value) |
-+----------+-------------------+
-| *Getter* | get_origin()      |
-+----------+-------------------+
++-----------+----------------------+
+| *Default* | ``Vector3(0, 0, 0)`` |
++-----------+----------------------+
+| *Setter*  | set_origin(value)    |
++-----------+----------------------+
+| *Getter*  | get_origin()         |
++-----------+----------------------+
 
 The location of the ballast.
 

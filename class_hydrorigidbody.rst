@@ -11,7 +11,7 @@ HydroRigidBody
 
 **Inherits:** 
 
-A RigidBody with buoyancy and other related forces when it is inside a `WaterArea <class_WaterArea>`_.
+A RigidBody3D with buoyancy and other related forces when it is inside a `WaterArea3D <class_WaterArea3D>`_.
 
 Description
 -----------

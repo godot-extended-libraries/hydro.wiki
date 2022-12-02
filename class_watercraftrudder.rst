@@ -21,15 +21,15 @@ This will generate a rudder of a given size and calculate the forces along with 
 Properties
 ----------
 
-+---------+-------------------------------------------------------------+
-| float   | `depth <class_WatercraftRudder_property_depth>`_         |
-+---------+-------------------------------------------------------------+
-| Vector3 | `direction <class_WatercraftRudder_property_direction>`_ |
-+---------+-------------------------------------------------------------+
-| float   | `length <class_WatercraftRudder_property_length>`_       |
-+---------+-------------------------------------------------------------+
-| Vector3 | `origin <class_WatercraftRudder_property_origin>`_       |
-+---------+-------------------------------------------------------------+
++---------+-------------------------------------------------------------+----------------------+
+| float   | `depth <class_WatercraftRudder_property_depth>`_         | ``1.0``              |
++---------+-------------------------------------------------------------+----------------------+
+| Vector3 | `direction <class_WatercraftRudder_property_direction>`_ | ``Vector3(0, 0, 0)`` |
++---------+-------------------------------------------------------------+----------------------+
+| float   | `length <class_WatercraftRudder_property_length>`_       | ``1.0``              |
++---------+-------------------------------------------------------------+----------------------+
+| Vector3 | `origin <class_WatercraftRudder_property_origin>`_       | ``Vector3(0, 0, 0)`` |
++---------+-------------------------------------------------------------+----------------------+
 
 Property Descriptions
 ---------------------
@@ -38,11 +38,13 @@ Property Descriptions
 
 - float **depth**
 
-+----------+------------------+
-| *Setter* | set_depth(value) |
-+----------+------------------+
-| *Getter* | get_depth()      |
-+----------+------------------+
++-----------+------------------+
+| *Default* | ``1.0``          |
++-----------+------------------+
+| *Setter*  | set_depth(value) |
++-----------+------------------+
+| *Getter*  | get_depth()      |
++-----------+------------------+
 
 The extent of the rudder below the origin.
 
@@ -52,11 +54,13 @@ The extent of the rudder below the origin.
 
 - Vector3 **direction**
 
-+----------+----------------------+
-| *Setter* | set_direction(value) |
-+----------+----------------------+
-| *Getter* | get_direction()      |
-+----------+----------------------+
++-----------+----------------------+
+| *Default* | ``Vector3(0, 0, 0)`` |
++-----------+----------------------+
+| *Setter*  | set_direction(value) |
++-----------+----------------------+
+| *Getter*  | get_direction()      |
++-----------+----------------------+
 
 The direction the rudder will face.  Change the direction to steer the rudder.
 
@@ -66,11 +70,13 @@ The direction the rudder will face.  Change the direction to steer the rudder.
 
 - float **length**
 
-+----------+-------------------+
-| *Setter* | set_length(value) |
-+----------+-------------------+
-| *Getter* | get_length()      |
-+----------+-------------------+
++-----------+-------------------+
+| *Default* | ``1.0``           |
++-----------+-------------------+
+| *Setter*  | set_length(value) |
++-----------+-------------------+
+| *Getter*  | get_length()      |
++-----------+-------------------+
 
 The length of the rudder in the specified direction.
 
@@ -80,11 +86,13 @@ The length of the rudder in the specified direction.
 
 - Vector3 **origin**
 
-+----------+-------------------+
-| *Setter* | set_origin(value) |
-+----------+-------------------+
-| *Getter* | get_origin()      |
-+----------+-------------------+
++-----------+----------------------+
+| *Default* | ``Vector3(0, 0, 0)`` |
++-----------+----------------------+
+| *Setter*  | set_origin(value)    |
++-----------+----------------------+
+| *Getter*  | get_origin()         |
++-----------+----------------------+
 
 The location of the rudder.
 

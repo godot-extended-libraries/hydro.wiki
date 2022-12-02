@@ -21,13 +21,13 @@ This can be used to add prop or jet drives, bow thrusters, or more to a `HydroRi
 Properties
 ----------
 
-+---------+-----------------------------------------------------------------+
-| Vector3 | `direction <class_WatercraftPropulsion_property_direction>`_ |
-+---------+-----------------------------------------------------------------+
-| Vector3 | `origin <class_WatercraftPropulsion_property_origin>`_       |
-+---------+-----------------------------------------------------------------+
-| float   | `value <class_WatercraftPropulsion_property_value>`_         |
-+---------+-----------------------------------------------------------------+
++---------+-----------------------------------------------------------------+----------------------+
+| Vector3 | `direction <class_WatercraftPropulsion_property_direction>`_ | ``Vector3(0, 0, 0)`` |
++---------+-----------------------------------------------------------------+----------------------+
+| Vector3 | `origin <class_WatercraftPropulsion_property_origin>`_       | ``Vector3(0, 0, 0)`` |
++---------+-----------------------------------------------------------------+----------------------+
+| float   | `value <class_WatercraftPropulsion_property_value>`_         | ``0.0``              |
++---------+-----------------------------------------------------------------+----------------------+
 
 Property Descriptions
 ---------------------
@@ -36,11 +36,13 @@ Property Descriptions
 
 - Vector3 **direction**
 
-+----------+----------------------+
-| *Setter* | set_direction(value) |
-+----------+----------------------+
-| *Getter* | get_direction()      |
-+----------+----------------------+
++-----------+----------------------+
+| *Default* | ``Vector3(0, 0, 0)`` |
++-----------+----------------------+
+| *Setter*  | set_direction(value) |
++-----------+----------------------+
+| *Getter*  | get_direction()      |
++-----------+----------------------+
 
 The direction that the propulsion system will push the watercraft.
 
@@ -50,11 +52,13 @@ The direction that the propulsion system will push the watercraft.
 
 - Vector3 **origin**
 
-+----------+-------------------+
-| *Setter* | set_origin(value) |
-+----------+-------------------+
-| *Getter* | get_origin()      |
-+----------+-------------------+
++-----------+----------------------+
+| *Default* | ``Vector3(0, 0, 0)`` |
++-----------+----------------------+
+| *Setter*  | set_origin(value)    |
++-----------+----------------------+
+| *Getter*  | get_origin()         |
++-----------+----------------------+
 
 The location of the propulsion system.
 
@@ -64,11 +68,13 @@ The location of the propulsion system.
 
 - float **value**
 
-+----------+------------------+
-| *Setter* | set_value(value) |
-+----------+------------------+
-| *Getter* | get_value()      |
-+----------+------------------+
++-----------+------------------+
+| *Default* | ``0.0``          |
++-----------+------------------+
+| *Setter*  | set_value(value) |
++-----------+------------------+
+| *Getter*  | get_value()      |
++-----------+------------------+
 
 The amount of thrust applied by the propulsion system.
 
