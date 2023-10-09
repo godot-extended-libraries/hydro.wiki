@@ -2,7 +2,7 @@
 
 ## Overview
 
-Hydro is a module for Godot 3.2 which allows rigid bodies to behave realistically in water.  When an object enters the water, three forces will be calculated:
+Hydro is a module for Godot 3 and 4 which allows rigid bodies to behave realistically in water.  When an object enters the water, three forces will be calculated:
 
 *  Buoyancy - the pressure of the water causes an object to float.
 *  Drag - an object moving through the water will slow down.  The amount of drag is dependent on the object's shape.
@@ -64,7 +64,8 @@ If you have a complex object that is not floating properly, you can add an Immed
 *  Make sure that your water height function returns the desired height in global coordinates, and that your wave height does not exceed the bounds of its enclosing [WaterArea](class_WaterArea).
 
 ### Known issues
-Up to and including Godot 3.2.3, there is an [engine bug](https://github.com/godotengine/godot/issues/37048) in which getting the area of a face returns twice the area it should.  This impacts both the buoyancy and the drag/lift forces that are generated.  This module works around the bug, but if the problem is fixed on the engine side the results will become incorrect.  Should you need to disable the workaround, you can switch the macro [here](https://github.com/godot-extended-libraries/hydro/blob/master/src/hydro_rigid_body.cpp#L45).
+*  Dropping an object into a [WaterArea](class_WaterArea) from a large height can cause an inaccurately large buoyancy force to be generated, rocketing the object back out of the water.  In reality, a dropped object would lose a lot of its velocity to the impact with the water and this is not currently simulated.
+*  Objects with very large or small masses can end up with inaccuracies as well.  Sometimes increasing the physics step frequency can help, but this may be related to floating-point precision too.  It is yet to be determined whether double-precision will help with this.
 
 ## Testing
 
