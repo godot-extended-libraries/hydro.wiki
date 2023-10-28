@@ -28,9 +28,9 @@ For performance reasons, this is a native module that must be built from source 
 
 With this module, Godot will contain a several new Node types. [HydroRigidBody](class_HydroRigidBody) will do everything a normal RigidBody does, and adds the hydrodynamic forces on top of it.
 
-[WaterArea](class_WaterArea) defines the area in which hydrodynamic forces will be calculated.
+[WaterArea3D](class_waterarea3d) defines the area in which hydrodynamic forces will be calculated.
 
-To customize the ocean height or add waves of your WaterArea, attach a script to your WaterArea and add a new function:
+To customize the ocean height or add waves to your [WaterArea3D](class_waterarea3d), attach a script to your [WaterArea3D](class_waterarea3d) and add a new function:
 
 ``` 
 func _get_water_heights(positions):
@@ -61,15 +61,15 @@ If you have a complex object that is not floating properly, you can add an Immed
 *  Make sure all your normals face outwards.  If you see one force line facing the opposite direction of the rest, it's a good bet you need to check that face.
 *  Make sure you set a realistic mass.  For reference, a 1m cube of styrofoam weighs 50 kg, so dropping in a default 2x2x2 cube and leaving the mass set at the default 1 kg will not work very well.
 *  If you want an object to start in the water, place it as close to its "rest" height on the water as possible.  Starting a little too high is usually better than starting too low.
-*  Make sure that your water height function returns the desired height in global coordinates, and that your wave height does not exceed the bounds of its enclosing [WaterArea](class_WaterArea).
+*  Make sure that your water height function returns the desired height in global coordinates, and that your wave height does not exceed the bounds of its enclosing [WaterArea3D](class_waterarea3d).
 
 ### Known issues
-*  Dropping an object into a [WaterArea](class_WaterArea) from a large height can cause an inaccurately large buoyancy force to be generated, rocketing the object back out of the water.  In reality, a dropped object would lose a lot of its velocity to the impact with the water and this is not currently simulated.
+*  Dropping an object into a [WaterArea3D](class_waterarea3d) from a large height can cause an inaccurately large buoyancy force to be generated, rocketing the object back out of the water.  In reality, a dropped object would lose a lot of its velocity to the impact with the water and this is not currently simulated.
 *  Objects with very large or small masses can end up with inaccuracies as well.  Sometimes increasing the physics step frequency can help, but this may be related to floating-point precision too.  It is yet to be determined whether double-precision will help with this.
 
 ## Testing
 
-The `stresstest.gd` script can be used to generate and run a test in which one or more cubes will drop through a [WaterArea](class_WaterArea).
+The `stresstest.gd` script can be used to generate and run a test in which one or more cubes will drop through a [WaterArea3D](class_waterarea3d).
 
 You can configure the test using the following arguments:
 ```
