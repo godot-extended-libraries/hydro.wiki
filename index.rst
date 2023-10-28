@@ -9,3 +9,17 @@
 All classes
 ===========
 
+Variant types
+=============
+
+.. toctree::
+    :maxdepth: 1
+    :name: toc-class-ref-variants
+
+    class_variant
+    class_hydrorigidbody
+    class_waterarea3d
+    class_watercraftballast
+    class_watercraftpropulsion
+    class_watercraftrudder
+
